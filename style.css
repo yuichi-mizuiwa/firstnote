@@ -1,0 +1,51 @@
+/* First Note のページ共通の見た目（アプリと同じ黒とネオンブルー） */
+:root {
+  --bg: #0B0B0C;
+  --card: #18181B;
+  --line: #3F3F46;
+  --text: #F4F4F5;
+  --light: #D4D4D8;
+  --sub: #A1A1AA;
+  --blue: #4B4BFF;
+  --blue-lt: #B4B8FF;
+  --blue-deep: #15153A;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--light);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 24px 20px 56px; }
+nav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 32px; }
+nav a {
+  padding: 6px 14px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--card);
+  color: var(--blue-lt); font-size: 14px; font-weight: 700; text-decoration: none;
+}
+nav a[aria-current="page"] { background: var(--blue-deep); border-color: rgba(75, 75, 255, 0.6); color: var(--text); }
+.app { color: var(--blue-lt); font-size: 14px; font-weight: 700; letter-spacing: 0.08em; margin: 0 0 4px; }
+h1 { color: var(--text); font-size: 28px; font-weight: 900; line-height: 1.35; margin: 0 0 20px; }
+h2 {
+  color: var(--text); font-size: 19px; font-weight: 900; line-height: 1.4;
+  margin: 40px 0 12px; padding-left: 12px; border-left: 4px solid var(--blue);
+}
+h3 { color: var(--text); font-size: 16px; font-weight: 700; margin: 0 0 6px; }
+p { margin: 0 0 12px; }
+ul { margin: 0 0 12px; padding-left: 1.3em; }
+li { margin-bottom: 4px; }
+a { color: var(--blue-lt); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin-bottom: 12px; }
+.card p:last-child, .card ul:last-child { margin-bottom: 0; }
+.qa h3::before { content: "Q. "; color: var(--blue-lt); }
+.mail {
+  display: inline-block; margin: 4px 0 16px; padding: 12px 18px; border-radius: 14px;
+  background: var(--blue); color: #fff; font-weight: 900; text-decoration: none; word-break: break-all;
+}
+.date { color: var(--sub); font-size: 14px; margin-top: 40px; }
+footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--sub); font-size: 14px; }
+footer a { margin-right: 16px; }
