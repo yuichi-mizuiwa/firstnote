@@ -3,19 +3,226 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>First Note</title>
-<meta name="theme-color" content="#0B0B0C">
-<link rel="stylesheet" href="style.css">
+<title>First Note｜ライブ本番のオケ再生アプリ</title>
+<meta name="description" content="1曲ごとに、ピタッと止まる。ライブ本番のためのiPhone用オケ（バックトラック）再生アプリ。無料で全機能を試せます。">
+<meta name="theme-color" content="#07080a">
+<link rel="canonical" href="https://yuichi-mizuiwa.github.io/firstnote/">
+<link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="First Note">
+<meta property="og:title" content="First Note｜ライブ本番のオケ再生アプリ">
+<meta property="og:description" content="1曲ごとに、ピタッと止まる。ライブ本番のためのiPhone用オケ（バックトラック）再生アプリ。無料で全機能を試せます。">
+<meta property="og:url" content="https://yuichi-mizuiwa.github.io/firstnote/">
+<meta property="og:image" content="https://yuichi-mizuiwa.github.io/firstnote/images/og-icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#07080a;word-break:auto-phrase;line-break:strict}
+a{color:#a5a5ff}a:hover{color:#ffffff}
+html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}a:focus-visible{outline:2px solid #a5a5ff;outline-offset:3px;border-radius:4px}@media (min-width: 900px) and (prefers-reduced-motion: no-preference){html{scroll-snap-type:y proximity}.page>section{scroll-snap-align:start}}
+</style>
 </head>
 <body>
-<div class="wrap">
-  <p class="app">FIRST NOTE</p>
-  <h1>First Note</h1>
-  <p>ライブ本番のためのオケ（バックトラック）再生アプリです。</p>
-  <nav>
-    <a href="privacy.html">プライバシーポリシー</a>
-    <a href="support.html">サポート</a>
-  </nav>
+<div class="page" style="font-family: 'Noto Sans JP', 'Inter', sans-serif; color: #f2f4f7; background: #07080a; line-height: 1.7">
+
+<section style="background: radial-gradient(ellipse 60% 70% at 72% 0%, #1d1d66 0%, #07080a 70%); padding: 40px 24px 96px">
+<div style="max-width: 1160px; margin: 0 auto">
+<nav style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; margin-bottom: 64px">
+<a href="./" style="display: flex; align-items: center; gap: 12px; color: #f2f4f7; text-decoration: none">
+<img src="images/icon-160.webp" alt="" width="40" height="40" style="display: block; width: 40px; height: 40px; border-radius: 10px">
+<span style="font-family: Inter, sans-serif; font-weight: 800; font-size: 20px; letter-spacing: 0.02em">First Note</span>
+</a>
+<div style="display: flex; gap: 24px; font-size: 14px; flex-wrap: wrap">
+<a href="story.html">開発ストーリー</a><a href="support.html#faq">よくある質問</a>
+</div>
+</nav>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 520px; min-width: 0">
+<p style="margin: 0 0 16px; font-size: 16px; font-weight: 700; color: #a5a5ff; letter-spacing: 0.08em">ライブ本番のオケ再生アプリ</p>
+<h1 style="margin: 0; font-size: clamp(38px, 7vw, 64px); line-height: 1.25; font-weight: 900"><span style="display: inline-block">1曲ごとに、</span><br><span style="display: inline-block; color: #8b8bff">ピタッと止まる。</span></h1>
+<p style="margin: 24px 0 40px; font-size: clamp(16px, 2.2vw, 20px); color: #b9c1cc">次の曲は、あなたの合図まで流れない。<br>暗いステージでも、押し間違えない。</p>
+<div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap">
+<span style="display: inline-flex; align-items: center; border: 1px solid #3a3e47; color: #d6dbe2; padding: 14px 28px; border-radius: 12px; font-weight: 700; font-size: 17px">App Storeで近日公開</span>
+<span style="font-size: 14px; color: #8b95a3">無料で全機能を試せる、iPhone用アプリ</span>
+</div>
+</div>
+<div style="flex: 0 0 276px; margin: 0 auto; width: 260px; border: 8px solid #2a2f36; border-radius: 44px; overflow: hidden; background: #0a0a0b; box-shadow: 0 0 80px rgba(75,75,255,0.35)">
+<img src="images/stage-standby.webp" alt="STANDBYで次の曲の頭に止まって待っている画面" style="display: block; width: 100%; height: auto">
+</div>
+</div>
+</div>
+</section>
+
+<section style="background: #101216; padding: clamp(64px, 8vw, 96px) 24px">
+<div style="max-width: 1160px; margin: 0 auto">
+<h2 style="margin: 0 0 48px; font-size: clamp(28px, 5vw, 40px); font-weight: 900; text-align: center"><span style="display: inline-block">こんなヒヤッと、</span><span style="display: inline-block">ありませんか。</span></h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
+<div style="background: #181c22; border-radius: 20px; padding: 32px">
+<div style="font-size: clamp(19px, 2.4vw, 22px); font-weight: 700; margin-bottom: 8px">止め忘れて、次の曲が流れ出した</div>
+<p style="margin: 0; color: #a3acb8; font-size: 15px">MCを始めたとたん、次の曲のオケが鳴ってしまった。</p>
+</div>
+<div style="background: #181c22; border-radius: 20px; padding: 32px">
+<div style="font-size: clamp(19px, 2.4vw, 22px); font-weight: 700; margin-bottom: 8px">暗いステージで、押し間違えた</div>
+<p style="margin: 0; color: #a3acb8; font-size: 15px">小さなボタンを、緊張の中で正確に押すのは難しい。</p>
+</div>
+<div style="background: #181c22; border-radius: 20px; padding: 32px">
+<div style="font-size: clamp(19px, 2.4vw, 22px); font-weight: 700; margin-bottom: 8px">MCが長引いて、持ち時間をオーバー</div>
+<p style="margin: 0; color: #a3acb8; font-size: 15px">時計と残りの曲を、話しながら暗算していた。</p>
+</div>
+</div>
+<p style="margin: 40px 0 0; text-align: center; font-size: 18px; color: #d6dbe2">First Noteは、そんな本番の「ヒヤッと」をなくすために作りました。</p>
+</div>
+</section>
+
+<section style="background: #13134a; padding: clamp(64px, 8vw, 96px) 24px">
+<div style="max-width: 1160px; margin: 0 auto">
+<p style="margin: 0 0 8px; text-align: center; font-size: 15px; font-weight: 700; color: #a5a5ff; letter-spacing: 0.1em">ライブ本番で使うための</p>
+<h2 style="margin: 0 0 48px; font-size: clamp(28px, 5vw, 40px); font-weight: 900; text-align: center">3つの約束</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
+<div style="border: 1px solid #3a3aa0; border-radius: 20px; padding: 32px">
+<div style="font-family: Inter, sans-serif; font-size: 14px; font-weight: 800; color: #a5a5ff">01</div>
+<div style="font-size: clamp(22px, 2.8vw, 26px); font-weight: 900; margin: 4px 0 8px">勝手に鳴らない</div>
+<p style="margin: 0; color: #c3c3e0; font-size: 15px">1曲終わるごとに、次の曲の頭で止まって待ちます。再生はスライド操作だけ。</p>
+</div>
+<div style="border: 1px solid #3a3aa0; border-radius: 20px; padding: 32px">
+<div style="font-family: Inter, sans-serif; font-size: 14px; font-weight: 800; color: #a5a5ff">02</div>
+<div style="font-size: clamp(22px, 2.8vw, 26px); font-weight: 900; margin: 4px 0 8px">途中で止まらない</div>
+<p style="margin: 0; color: #c3c3e0; font-size: 15px">画面をロックしても、曲は最後まで鳴り続けます。止めたいときは、すぐ止まります。</p>
+</div>
+<div style="border: 1px solid #3a3aa0; border-radius: 20px; padding: 32px">
+<div style="font-family: Inter, sans-serif; font-size: 14px; font-weight: 800; color: #a5a5ff">03</div>
+<div style="font-size: clamp(22px, 2.8vw, 26px); font-weight: 900; margin: 4px 0 8px">音源に手を加えない</div>
+<p style="margin: 0; color: #c3c3e0; font-size: 15px">音量も音色も、作ったときのまま。あなたが意図した音を、そのまま客席へ届けます。</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background: #07080a; padding: clamp(64px, 7vw, 88px) 24px">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 480px; min-width: 0">
+<h2 style="margin: 0 0 16px; font-size: clamp(28px, 5vw, 44px); line-height: 1.35; font-weight: 900"><span style="display: inline-block">スライドで再生、</span><br><span style="display: inline-block; color: #ff4d5e">ダブルタップで停止。</span></h2>
+<p style="margin: 0; font-size: clamp(16px, 2vw, 18px); color: #b9c1cc">暗いステージでも、押し間違えない。停止は、再生した直後でも必ずすぐ効きます。</p>
+</div>
+<div style="flex: 0 0 246px; margin: 0 auto; width: 230px; border: 8px solid #2a2f36; border-radius: 40px; overflow: hidden; background: #0a0a0b; box-shadow: 0 0 90px rgba(255,77,94,0.28)">
+<img src="images/stage-onair.webp" alt="ON AIRの再生中の画面" style="display: block; width: 100%; height: auto">
+</div>
+</div>
+</section>
+
+<section style="background: #101216; padding: clamp(64px, 7vw, 88px) 24px">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap-reverse; align-items: center; gap: 56px">
+<div style="flex: 0 0 246px; margin: 0 auto; position: relative; width: 246px">
+<div style="position: relative; width: 230px; border: 8px solid #2a2f36; border-radius: 40px; overflow: hidden; background: #0a0a0b; box-shadow: 0 0 90px rgba(255,201,64,0.28)">
+<img src="images/stage-mc-time.webp" alt="MCに使える時間が黄色で表示された待機中の画面" style="display: block; width: 100%; height: auto">
+<div aria-hidden="true" style="position: absolute; left: 3.6%; top: 73.4%; width: 92.8%; height: 4.6%; box-sizing: border-box; border: 2px solid #ffc940; border-radius: 8px; box-shadow: 0 0 12px rgba(255,201,64,0.7)"></div>
+</div>
+<svg aria-hidden="true" width="20" height="22" viewBox="0 0 20 22" style="position: absolute; right: -30px; top: 375px"><path d="M2 11 L18 2 L18 20 Z" fill="#ffc940"></path></svg>
+</div>
+<div style="flex: 1 1 480px; min-width: 0">
+<h2 style="margin: 0 0 16px; font-size: clamp(28px, 5vw, 44px); line-height: 1.35; font-weight: 900"><span style="display: inline-block">MCに使える時間が、</span><br><span style="display: inline-block; color: #ffc940">ひと目でわかる。</span></h2>
+<p style="margin: 0; font-size: clamp(16px, 2vw, 18px); color: #b9c1cc">持ち時間と残りの曲から、自動で計算。2分を切ると黄色、オーバーすると赤で知らせます。</p>
+</div>
+</div>
+</section>
+
+<section style="background: #07080a; padding: clamp(64px, 7vw, 88px) 24px">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 480px; min-width: 0">
+<h2 style="margin: 0 0 16px; font-size: clamp(28px, 5vw, 44px); line-height: 1.35; font-weight: 900"><span style="display: inline-block">急なアンコールにも、</span><br><span style="display: inline-block; color: #ff4d5e">すぐ応える。</span></h2>
+<p style="margin: 0; font-size: clamp(16px, 2vw, 18px); color: #b9c1cc">全曲が終わった画面から「＋もう1曲」。曲ライブラリの全曲から選べます。</p>
+</div>
+<div style="flex: 0 0 246px; margin: 0 auto; position: relative; width: 246px">
+<div style="position: relative; width: 230px; border: 8px solid #2a2f36; border-radius: 40px; overflow: hidden; background: #0a0a0b; box-shadow: 0 0 90px rgba(255,77,94,0.28)">
+<img src="images/stage-great-show.webp" alt="GREAT SHOW!と＋もう1曲のボタンがある全曲終了の画面" style="display: block; width: 100%; height: auto">
+<div aria-hidden="true" style="position: absolute; left: 50.6%; top: 88.9%; width: 45.4%; height: 6.7%; box-sizing: border-box; border: 2px solid #ff4d5e; border-radius: 8px; box-shadow: 0 0 12px rgba(255,77,94,0.7)"></div>
+</div>
+<svg aria-hidden="true" width="20" height="22" viewBox="0 0 20 22" style="position: absolute; left: -30px; top: 458px"><path d="M18 11 L2 2 L2 20 Z" fill="#ff4d5e"></path></svg>
+</div>
+</div>
+</section>
+
+<section style="background: #101216; padding: clamp(64px, 7vw, 88px) 24px">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap-reverse; align-items: center; gap: 56px">
+<div style="flex: 0 0 246px; margin: 0 auto; position: relative; width: 246px">
+<div style="position: relative; width: 230px; border: 8px solid #2a2f36; border-radius: 40px; overflow: hidden; background: #0a0a0b; box-shadow: 0 0 90px rgba(52,211,153,0.28)">
+<img src="images/stage-pedal.webp" alt="ペダル接続中で、もう一度踏むと再生と表示された画面" style="display: block; width: 100%; height: auto">
+<div aria-hidden="true" style="position: absolute; left: 41.6%; top: 7.8%; width: 18.4%; height: 3.6%; box-sizing: border-box; border: 2px solid #34d399; border-radius: 8px; box-shadow: 0 0 12px rgba(52,211,153,0.7)"></div>
+<div aria-hidden="true" style="position: absolute; left: 31.5%; top: 58.0%; width: 37.0%; height: 3.6%; box-sizing: border-box; border: 2px solid #34d399; border-radius: 8px; box-shadow: 0 0 12px rgba(52,211,153,0.7)"></div>
+</div>
+<svg aria-hidden="true" width="20" height="22" viewBox="0 0 20 22" style="position: absolute; right: -30px; top: 296px"><path d="M2 11 L18 2 L18 20 Z" fill="#34d399"></path></svg>
+</div>
+<div style="flex: 1 1 480px; min-width: 0">
+<h2 style="margin: 0 0 16px; font-size: clamp(28px, 5vw, 44px); line-height: 1.35; font-weight: 900"><span style="display: inline-block; color: #34d399">足でも操作できる。</span></h2>
+<p style="margin: 0; font-size: clamp(16px, 2vw, 18px); color: #b9c1cc">Bluetoothのフットペダルに対応。マイクスタンドのiPhoneに手を伸ばさなくても、楽器を持ったまま次の曲をスタートできます。</p>
+<p style="margin: 16px 0 0; font-size: 14px; color: #8b95a3">楽譜のページめくり用など、iPhoneにキーボードとしてつながるBluetoothペダルに対応しています（MIDIペダルは非対応）。<br>動作確認済み：IK Multimedia iRig BlueTurn</p>
+</div>
+</div>
+</section>
+
+<section style="background: #07080a; padding: clamp(64px, 7vw, 88px) 24px">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 480px; min-width: 0">
+<h2 style="margin: 0 0 16px; font-size: clamp(28px, 5vw, 44px); line-height: 1.35; font-weight: 900"><span style="display: inline-block">セトリを作るときから、</span><br><span style="display: inline-block; color: #34d399">時間がわかる。</span></h2>
+<p style="margin: 0; font-size: clamp(16px, 2vw, 18px); color: #b9c1cc">曲の合計と持ち時間から、MCに使える時間を表示。詰め込みすぎに、前もって気づけます。</p>
+</div>
+<div style="flex: 0 0 246px; margin: 0 auto; position: relative; width: 246px">
+<div style="position: relative; width: 230px; border: 8px solid #2a2f36; border-radius: 40px; overflow: hidden; background: #0a0a0b; box-shadow: 0 0 90px rgba(52,211,153,0.28)">
+<img src="images/setlist.webp" alt="曲の合計と持ち時間、MC時間が表示されたセットリストの画面" style="display: block; width: 100%; height: auto">
+<div aria-hidden="true" style="position: absolute; left: 3.0%; top: 18.6%; width: 94.0%; height: 3.6%; box-sizing: border-box; border: 2px solid #34d399; border-radius: 8px; box-shadow: 0 0 12px rgba(52,211,153,0.7)"></div>
+</div>
+<svg aria-hidden="true" width="20" height="22" viewBox="0 0 20 22" style="position: absolute; left: -30px; top: 99px"><path d="M18 11 L2 2 L2 20 Z" fill="#34d399"></path></svg>
+</div>
+</div>
+</section>
+
+<section style="background: #101216; padding: clamp(64px, 7vw, 88px) 24px">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap-reverse; align-items: center; gap: 56px">
+<div style="flex: 0 0 246px; margin: 0 auto; width: 230px; border: 8px solid #2a2f36; border-radius: 40px; overflow: hidden; background: #0a0a0b; box-shadow: 0 0 90px rgba(75,75,255,0.28)">
+<img src="images/select-songs.webp" alt="やる曲を順番にタップして選ぶ画面" style="display: block; width: 100%; height: auto">
+</div>
+<div style="flex: 1 1 480px; min-width: 0">
+<h2 style="margin: 0 0 16px; font-size: clamp(28px, 5vw, 44px); line-height: 1.35; font-weight: 900"><span style="display: inline-block">やる曲だけ選んで、</span><br><span style="display: inline-block; color: #8b8bff">すぐステージへ。</span></h2>
+<p style="margin: 0; font-size: clamp(16px, 2vw, 18px); color: #b9c1cc">いつものセトリから、やる順にタップするだけ。急な出番や、ライブバーのセッションにも。</p>
+</div>
+</div>
+</section>
+
+<section style="background: #07080a; padding: clamp(72px, 9vw, 112px) 24px">
+<div style="max-width: 760px; margin: 0 auto; text-align: center">
+<p style="margin: 0 0 16px; font-size: 18px; font-weight: 700; color: #a5a5ff; letter-spacing: 0.1em">開発ストーリー</p>
+<p style="margin: 0 0 24px; font-size: clamp(24px, 4vw, 32px); font-weight: 900; line-height: 1.5"><span style="display: inline-block">MC中に、</span><span style="display: inline-block">次の曲のオケが流れ出した。</span></p>
+<p style="margin: 0 0 32px; font-size: 17px; color: #b9c1cc">iPhoneのミュージックアプリでライブをしていた、ある夜のことです。現役でライブを続けるバンドマンが、自分たちのステージのために作りました。</p>
+<a href="story.html" style="font-size: 19px; font-weight: 700">開発ストーリーを読む →</a>
+</div>
+</section>
+
+<section style="background: #101216; padding: clamp(64px, 7vw, 88px) 24px">
+<div style="max-width: 760px; margin: 0 auto; text-align: center">
+<h2 style="margin: 0 0 16px; font-size: clamp(26px, 4.4vw, 36px); font-weight: 900"><span style="display: inline-block">無料で、</span><span style="display: inline-block; color: #34d399">すべての機能を試せます。</span></h2>
+<p style="margin: 0; font-size: clamp(16px, 2vw, 18px); color: #b9c1cc">曲ライブラリは2曲まで。リハーサルで一度お試しください。<br>気に入ったら1回の購入で、曲数の制限がなくなります。月額料金はかかりません。</p>
+</div>
+</section>
+
+<footer style="background: #07080a; padding: 112px 24px 64px">
+<div style="max-width: 1160px; margin: 0 auto; text-align: center">
+<p style="margin: 0 0 48px; font-size: clamp(22px, 3.6vw, 28px); font-weight: 900"><span style="display: inline-block">最初の1音から、</span><span style="display: inline-block; color: #e8b84b">最後のお疲れさままで。</span></p>
+<img src="images/great-show.webp" alt="GREAT SHOW! 全曲終了 お疲れさまでした！" style="display: block; width: 360px; max-width: 100%; height: auto; margin: 0 auto 56px; border-radius: 22px; box-shadow: 0 0 100px rgba(245,183,61,0.35)">
+<span style="display: inline-flex; align-items: center; border: 1px solid #3a3e47; color: #d6dbe2; padding: 14px 28px; border-radius: 12px; font-weight: 700; font-size: 17px">App Storeで近日公開</span>
+<div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 24px; margin: 104px 0 32px; font-size: 14px">
+<a href="story.html">開発ストーリー</a><a href="support.html#faq">よくある質問</a><a href="support.html">サポート</a><a href="privacy.html">プライバシーポリシー</a><a href="contact.html">お問い合わせ</a>
+</div>
+<div style="display: flex; justify-content: center; gap: 12px; margin: 0 0 24px">
+<a href="https://x.com/firstnote_app" aria-label="First Note の X" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 999px; border: 1px solid #2f333b; color: #d6dbe2"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"></path></svg></a>
+<a href="https://www.instagram.com/firstnote_app/" aria-label="First Note の Instagram" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 999px; border: 1px solid #2f333b; color: #d6dbe2"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></a>
+<a href="https://www.tiktok.com/@firstnote_app" aria-label="First Note の TikTok" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 999px; border: 1px solid #2f333b; color: #d6dbe2"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2.4 1.9 4 4.4 4.2v3.2c-1.6.1-3-.4-4.4-1.3v6.1c0 3.8-3.1 5.8-5.8 5.8C7.6 21 5 18.6 5 15.3c0-3.6 3.2-6 6.6-5.5v3.3c-1.6-.5-3.3.5-3.3 2.2 0 1.3 1 2.4 2.4 2.4 1.5 0 2.6-1 2.6-2.9V3h3.3z"></path></svg></a>
+</div>
+<p style="margin: 0; font-size: 12px; color: #8b95a3">© First Note</p>
+</div>
+</footer>
+
 </div>
 </body>
 </html>
