@@ -1,0 +1,36 @@
+# First Note（ファーストノート）
+
+> First Noteは、ライブ本番でオケ（バックトラック）を流すためのiPhoneアプリです。1曲が終わるごとに次の曲の頭でピタッと止まって待つので、MC中に次の曲が勝手に流れ出しません。ダウンロードは無料で全機能を試せ、1回の購入（買い切り）で曲数の制限がなくなります。
+
+- 対応: iPhone（iOS 27.2以降）。Androidは非対応
+- 配信: App Store（日本）
+- 料金: 無料ダウンロード。無料版は曲ライブラリ2曲まで。アプリ内購入（買い切り・月額なし）で制限解除
+- 向いている人: オケを使うバンド、弾き語り、ソロ楽器奏者、ライブバーのセッション
+- 開発: 現役でライブを続けるバンドマンが、自分たちのステージのために開発
+
+## 主な特長
+
+- 勝手に鳴らない: 1曲終わるごとに次の曲の頭で止まって待つ。再生はスライド操作なので、指が触れただけでは鳴らない
+- 途中で止まらない: 画面をロックしても最後まで鳴り続ける。停止はダブルタップで、再生直後でも必ずすぐ効く
+- 音源に手を加えない: 音量の自動調整やイコライザをかけず、作ったときの音のまま出す
+- MCに使える時間を表示: 持ち時間と残りの曲から自動計算。2分を切ると黄色、オーバーすると赤
+- フットペダル対応: キーボードとしてつながるBluetoothペダル（譜面のページめくり用など）で操作できる。動作確認済み: IK Multimedia iRig BlueTurn（MIDIペダルは非対応）
+- アンコール: 全曲終了の画面から「＋もう1曲」で曲ライブラリの曲をすぐ出せる
+- セットリスト: 曲の合計と持ち時間からMCに使える時間を表示。やる曲を順にタップして選ぶだけ
+- リハーサル: 途中で止めると止めた位置で一時停止し、ゲージで位置を変えてそこから再生できる
+- 音源: iPhoneの「ファイル」から取り込む。WAV・AIFF・ALACなどのロスレス推奨、AAC・MP3も可。Apple Musicなど配信サービスの曲は使えない
+- クリック（メトロノーム）機能はない。カウントはスティック音などをオケに含めて使う
+
+## ページ
+
+- [トップ](https://yuichi-mizuiwa.github.io/firstnote/): アプリの紹介
+- [開発ストーリー](https://yuichi-mizuiwa.github.io/firstnote/story.html): 作ったきっかけと、こだわった3つの約束
+- [よくある質問・サポート](https://yuichi-mizuiwa.github.io/firstnote/support.html): 料金、取り込み方、音源ファイル、ペダルなど
+- [お問い合わせ](https://yuichi-mizuiwa.github.io/firstnote/contact.html)
+- [プライバシーポリシー](https://yuichi-mizuiwa.github.io/firstnote/privacy.html): アプリは個人情報を集めず、データはiPhoneの中だけに保存
+
+## リンク
+
+- [App Store](https://apps.apple.com/jp/app/first-note-%E3%83%A9%E3%82%A4%E3%83%96%E6%9C%AC%E7%95%AA%E3%81%AE%E3%82%AA%E3%82%B1%E5%86%8D%E7%94%9F/id6842777260)
+- [X](https://x.com/firstnote_app) / [Instagram](https://www.instagram.com/firstnote_app/) / [TikTok](https://www.tiktok.com/@firstnote_app): @firstnote_app
+- 問い合わせ: firstnote.support@gmail.com
