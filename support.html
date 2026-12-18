@@ -176,7 +176,14 @@ html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-
 <p style="margin: 0 0 32px; text-align: center; font-size: 14px; color: #8b95a3">お急ぎの方は <a href="#contact">お問い合わせはこちら ↓</a></p>
 <h2 id="faq" style="margin: 0 0 24px; font-size: clamp(22px, 2.8vw, 28px); font-weight: 900; text-align: center; scroll-margin-top: 24px">よくある質問</h2>
 <div style="display: flex; flex-direction: column; gap: 12px">
-<h3 style="margin: 0 0 4px; font-size: 15px; font-weight: 700; color: #a5a5ff; letter-spacing: 0.08em">はじめに</h3>
+<nav aria-label="よくある質問のカテゴリー" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0 0 20px">
+<a href="#faq-start" style="display: inline-block; padding: 8px 16px; border-radius: 999px; border: 1px solid #2f333b; background: #101216; color: #d6dbe2; font-size: 14px; text-decoration: none">はじめに</a>
+<a href="#faq-prep" style="display: inline-block; padding: 8px 16px; border-radius: 999px; border: 1px solid #2f333b; background: #101216; color: #d6dbe2; font-size: 14px; text-decoration: none">曲の準備</a>
+<a href="#faq-use" style="display: inline-block; padding: 8px 16px; border-radius: 999px; border: 1px solid #2f333b; background: #101216; color: #d6dbe2; font-size: 14px; text-decoration: none">使い方・機能</a>
+<a href="#faq-trouble" style="display: inline-block; padding: 8px 16px; border-radius: 999px; border: 1px solid #2f333b; background: #101216; color: #d6dbe2; font-size: 14px; text-decoration: none">困ったとき</a>
+<a href="#faq-purchase" style="display: inline-block; padding: 8px 16px; border-radius: 999px; border: 1px solid #2f333b; background: #101216; color: #d6dbe2; font-size: 14px; text-decoration: none">購入について</a>
+</nav>
+<h3 id="faq-start" style="scroll-margin-top: 24px; margin: 0 0 4px; font-size: 15px; font-weight: 700; color: #a5a5ff; letter-spacing: 0.08em">はじめに</h3>
 <div style="background: #101216; border: 1px solid #23262d; border-radius: 18px; padding: 22px 24px">
 <h4 style="margin: 0 0 8px; font-size: 16px; font-weight: 700; display: flex; gap: 10px"><span style="font-family: Inter, sans-serif; color: #a5a5ff; flex: none" aria-hidden="true">Q</span><span>First Noteは、どんなアプリですか？</span></h4>
 <p style="margin: 0; padding-left: 24px; font-size: 15px; color: #b9c1cc">ライブ本番でオケ（バックトラック）を流すためのiPhoneアプリです。1曲が終わるごとに次の曲の頭で止まって待つので、MC中に次の曲が勝手に流れ出すことがありません。バンドのライブ、弾き語り、ソロ楽器の演奏、ライブバーのセッションなどで使えます。</p>
@@ -193,7 +200,7 @@ html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-
 <h4 style="margin: 0 0 8px; font-size: 16px; font-weight: 700; display: flex; gap: 10px"><span style="font-family: Inter, sans-serif; color: #a5a5ff; flex: none" aria-hidden="true">Q</span><span>Androidで使えますか？</span></h4>
 <p style="margin: 0; padding-left: 24px; font-size: 15px; color: #b9c1cc">First NoteはiPhone専用のアプリです。Androidには対応していません。</p>
 </div>
-<h3 style="margin: 28px 0 4px; font-size: 15px; font-weight: 700; color: #a5a5ff; letter-spacing: 0.08em">曲の準備</h3>
+<h3 id="faq-prep" style="scroll-margin-top: 24px; margin: 28px 0 4px; font-size: 15px; font-weight: 700; color: #a5a5ff; letter-spacing: 0.08em">曲の準備</h3>
 <div style="background: #101216; border: 1px solid #23262d; border-radius: 18px; padding: 22px 24px">
 <h4 style="margin: 0 0 8px; font-size: 16px; font-weight: 700; display: flex; gap: 10px"><span style="font-family: Inter, sans-serif; color: #a5a5ff; flex: none" aria-hidden="true">Q</span><span>曲はどうやって取り込みますか？</span></h4>
 <p style="margin: 0; padding-left: 24px; font-size: 15px; color: #b9c1cc">音源ファイルを、iPhoneの「ファイル」アプリ（iCloud Driveなど）に入れておきます。First Noteの曲ライブラリで右上の「＋ 取り込む」を押し、「ファイル」から曲を選ぶと取り込めます。何曲かまとめて選ぶこともできます（無料版は2曲まで）。</p>
@@ -206,7 +213,7 @@ html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-
 <h4 style="margin: 0 0 8px; font-size: 16px; font-weight: 700; display: flex; gap: 10px"><span style="font-family: Inter, sans-serif; color: #a5a5ff; flex: none" aria-hidden="true">Q</span><span>Apple Musicなどの曲は使えますか？</span></h4>
 <p style="margin: 0; padding-left: 24px; font-size: 15px; color: #b9c1cc">使えません。Apple Musicなどの音楽配信サービス（サブスク）の曲は、著作権保護がかかっているため、再生できません。iPhoneに保存した音源ファイル（WAV・MP3など）を、「ファイル」から読み込んで使います。</p>
 </div>
-<h3 style="margin: 28px 0 4px; font-size: 15px; font-weight: 700; color: #a5a5ff; letter-spacing: 0.08em">使い方・機能</h3>
+<h3 id="faq-use" style="scroll-margin-top: 24px; margin: 28px 0 4px; font-size: 15px; font-weight: 700; color: #a5a5ff; letter-spacing: 0.08em">使い方・機能</h3>
 <div style="background: #101216; border: 1px solid #23262d; border-radius: 18px; padding: 22px 24px">
 <h4 style="margin: 0 0 8px; font-size: 16px; font-weight: 700; display: flex; gap: 10px"><span style="font-family: Inter, sans-serif; color: #a5a5ff; flex: none" aria-hidden="true">Q</span><span>フットペダルは使えますか？</span></h4>
 <p style="margin: 0; padding-left: 24px; font-size: 15px; color: #b9c1cc">Bluetoothでキーボードとしてつながるペダル（譜面のページめくり用など）に対応しています。踏みっぱなしにすると連続でキーを送るタイプには、対応していません。</p>
@@ -219,12 +226,12 @@ html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-
 <h4 style="margin: 0 0 8px; font-size: 16px; font-weight: 700; display: flex; gap: 10px"><span style="font-family: Inter, sans-serif; color: #a5a5ff; flex: none" aria-hidden="true">Q</span><span>クリック（メトロノーム）は鳴らせますか？</span></h4>
 <p style="margin: 0; padding-left: 24px; font-size: 15px; color: #b9c1cc">First Noteにクリックの機能はありません。曲の頭にカウントが必要なときは、スティックの音などをオケに入れておくのがおすすめです。</p>
 </div>
-<h3 style="margin: 28px 0 4px; font-size: 15px; font-weight: 700; color: #a5a5ff; letter-spacing: 0.08em">困ったとき</h3>
+<h3 id="faq-trouble" style="scroll-margin-top: 24px; margin: 28px 0 4px; font-size: 15px; font-weight: 700; color: #a5a5ff; letter-spacing: 0.08em">困ったとき</h3>
 <div style="background: #101216; border: 1px solid #23262d; border-radius: 18px; padding: 22px 24px">
 <h4 style="margin: 0 0 8px; font-size: 16px; font-weight: 700; display: flex; gap: 10px"><span style="font-family: Inter, sans-serif; color: #a5a5ff; flex: none" aria-hidden="true">Q</span><span>音が出ません。</span></h4>
 <p style="margin: 0; padding-left: 24px; font-size: 15px; color: #b9c1cc">ステージ画面の右上の出力表示で、どこから音が出ているかを確かめてください。オーディオインターフェースは、つなぐと自動で切り替わります。表示が変わらないときは、ケーブルを抜き差しするか、First Noteを開き直してください。</p>
 </div>
-<h3 style="margin: 28px 0 4px; font-size: 15px; font-weight: 700; color: #a5a5ff; letter-spacing: 0.08em">購入について</h3>
+<h3 id="faq-purchase" style="scroll-margin-top: 24px; margin: 28px 0 4px; font-size: 15px; font-weight: 700; color: #a5a5ff; letter-spacing: 0.08em">購入について</h3>
 <div style="background: #101216; border: 1px solid #23262d; border-radius: 18px; padding: 22px 24px">
 <h4 style="margin: 0 0 8px; font-size: 16px; font-weight: 700; display: flex; gap: 10px"><span style="font-family: Inter, sans-serif; color: #a5a5ff; flex: none" aria-hidden="true">Q</span><span>機種変更したら、購入した内容はどうなりますか？</span></h4>
 <p style="margin: 0; padding-left: 24px; font-size: 15px; color: #b9c1cc">同じApple Accountでサインインしていれば、追加の料金なしで、すべての機能をそのまま使えます。購入の画面の「購入を復元」から戻すこともできます。</p>
