@@ -33,4 +33,5 @@
 
 - [App Store](https://apps.apple.com/jp/app/first-note-%E3%83%A9%E3%82%A4%E3%83%96%E6%9C%AC%E7%95%AA%E3%81%AE%E3%82%AA%E3%82%B1%E5%86%8D%E7%94%9F/id6842777260)
 - [X](https://x.com/firstnote_app) / [Instagram](https://www.instagram.com/firstnote_app/) / [TikTok](https://www.tiktok.com/@firstnote_app): @firstnote_app
+- [note](https://note.com/firstnote_app): 開発の裏話
 - 問い合わせ: firstnote.support@gmail.com
